@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "classx-liveboard",
+	"name": "classx-liveboard",
+	"shortname": "LiveBoard",
+	"description": "Controls ClassX LiveBoard graphics playout",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-classx-liveboard.git",
+	"bugs": "https://github.com/bitfocus/companion-module-classx-liveboard/issues",
+	"maintainers": [
+		{
+			"name": "Pablo García",
+			"email": "pablomorpheo@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "ClassX",
+	"products": ["LiveBoard"],
+	"keywords": ["Graphics", "Playout"]
+}
