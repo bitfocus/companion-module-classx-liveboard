@@ -1,27 +1,34 @@
 {
 	"name": "classx-liveboard",
-	"version": "1.0.1",
-	"api_version": "1.0.0",
-	"keywords": [
-		"ClassX",
-		"LiveBoard"
-	],
-	"product": "LiveBoard",
-	"shortname": "LiveBoard",
-	"description": "Module to interact with ClassX LiveBoard",
-	"main": "index.js",
-	"manufacturer": "ClassX",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
 	},
 	"author": "Pablo García <pablomorpheo@gmail.com>",
 	"license": "MIT",
+	"homepage": "https://github.com/bitfocus/companion-module-classx-liveboard#readme",
+	"bugs": {
+		"url": "https://github.com/bitfocus/companion-module-classx-liveboard/issues"
+	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-classx-liveboard.git"
 	},
-	"bugs": {
-		"url": "https://github.com/bitfocus/companion-module-classx-liveboard/issues"
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
 	},
-	"homepage": "https://github.com/bitfocus/companion-module-classx-liveboard#readme"
+	"dependencies": {
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
